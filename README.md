@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Alok Shah 👋
+### Aspiring Clinical Programmer & Data Scientist
 
-<!--
-**Al-okPharmaTech/Al-okPharmaTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🔬 About Me
+- 🔭 I’m currently working on: **Framingham Heart Study (Baseline & Safety Analysis)**
+- 📚 Learning & Applying: **Base SAS, Clinical Trial Data Workflows (SDTM/ADaM concepts), & SQL**
+- 🎯 Goal: **Seeking Clinical SAS / Data Analyst Internship Opportunities (2026)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Skills
+- **Languages & Software:** SAS Studio (Base SAS), SQL, Python
+- **Clinical & Analytics:** Data Cleaning, Conditional Logic Derivations, TLFs (Tables, Listings, Figures), PROC MEANS, PROC FREQ
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+### 📌 Featured Projects
+#### 🩺 [Framingham Heart Study - Clinical Baseline Analysis][(https://github.com/Al-okPharmaTech/Framingham-Heart-Study-Project.git)]
+- **Objective:** Simulated SAP execution generating demographic summary tables and cardiovascular risk derivations.
+- **Tech Used:** SAS `DATA` steps, `PROC MEANS`, `PROC FREQ`, `ODS`.# AI-okPharmaTech
